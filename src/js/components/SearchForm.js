@@ -1,3 +1,29 @@
+//CONTROLA EL INPUT Y SUBMIT
+
+export class SearchForm{
+    constructor(formSelector, gallery, unsplashService){
+        this.form = document.querySelector(formSelector);
+        this.input = this.form.querySelector(".search-input");
+        this.gallery = gallery;
+        this.unsplash = unsplashService;
+
+        this.form.addEventListener("submit", (e) => this.handleSubmit(e));
+    }
+
+    async handleSubmit (e){
+        e.preventDefault();
+        const input = this.form.querySelector(".search-input");
+        const query = input.value.trim();
+
+        if (!query) return;
+
+        const photos = await this.unsplash.searchPhoto(query);
+        this.gallery.renderImages(photos);
+
+        input.value = "";
+    }
+}
+
 // CONTROLA EL INPUT Y SUBMIT
 
 export class SearchForm {
