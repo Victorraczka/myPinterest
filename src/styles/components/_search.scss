@@ -1,0 +1,12 @@
+@use "../general/variable" as v;
+
+.search-form{
+    flex: 1;
+}
+
+.search-input{
+    width: 100%;
+    padding: 0.7rem 1rem;
+    border-radius: 25px;
+    background-color: v.$color-gray;
+}

@@ -1,0 +1,14 @@
+// ESTILOS BASE, TIPOGRAFIA
+@use "../general/variable" as v;
+
+body {
+  font-family: v.$font-main;
+  background-color: v.$color-white;
+  color: v.$color-black;
+}
+
+main {
+  max-width: v.$max-width;
+  margin: 0 auto;
+  padding: 1rem;
+}

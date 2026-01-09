@@ -1,0 +1,13 @@
+//IMPORTAMOS TODOS LOS PARCIALES
+
+@use "./general/variable";
+@use "./general/extends";
+@use "./general/mixins";
+
+@use "./base/base";
+
+@use "./components/card";
+@use "./components/search";
+
+@use "./layout/gallery";
+@use "./layout/header";
